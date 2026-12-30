@@ -1,1 +1,2 @@
 # TemperMonke
+For browser extension.
